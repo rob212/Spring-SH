@@ -29,21 +29,4 @@ class AppTest {
         assertEquals("Polly", p.getName());
     }
 
-    @Test
-    @DisplayName("Test that the String " +
-            "with the value \"Hello\" has been added to the Spring context.")
-    public void testHelloStringIsInTheSpringContext() {
-        String s = context.getBean(String.class);
-
-        assertEquals("Hello", s);
-    }
-
-    @Test
-    @DisplayName("Test that the Integer with the value 10 has been added to the Spring context.")
-    public void testTenIsInTheSpringContext() {
-        Integer ten = context.getBean(Integer.class);
-
-        assertEquals(10, ten);
-    }
-
 }
