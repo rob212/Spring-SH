@@ -15,7 +15,7 @@ public class Main {
 
         Supplier<Parrot> parrotSupplier = () -> x;
 
-        context.registerBean("parrot1", Parrot.class, parrotSupplier);
+        context.registerBean("parrot1", Parrot.class, parrotSupplier, bc -> bc.setPrimary(true));
 
         Parrot p = context.getBean(Parrot.class);
         System.out.println(p.getName());
